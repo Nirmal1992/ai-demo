@@ -1,2 +1,2 @@
 # ai-demo
-Demo app for AI
+Demo app for AI.
